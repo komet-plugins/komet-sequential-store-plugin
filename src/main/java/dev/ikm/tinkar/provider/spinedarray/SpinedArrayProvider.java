@@ -799,6 +799,12 @@ public class SpinedArrayProvider implements PrimitiveDataService, EntityStore, N
         return name;
     }
 
+    /** @return whether the store is ephemeral, held in memory with nothing on disk */
+    @Override
+    public boolean memoryOnly() {
+        return ephemeral;
+    }
+
     @Override
     public void erase(long nid) {
         this.dataUseIndex.invalidate("a repair erased " + nid);
