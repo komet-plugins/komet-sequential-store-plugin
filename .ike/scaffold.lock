@@ -1,6 +1,6 @@
 schema: 1
-standards-version: '287'
-applied: '2026-12-13T01:31:46.352636Z'
+standards-version: '288'
+applied: '2026-12-14T16:49:08.022481Z'
 files:
   .gitignore:
     tier: tracked-block
